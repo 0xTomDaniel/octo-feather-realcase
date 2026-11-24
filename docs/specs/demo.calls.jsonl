@@ -1,0 +1,1 @@
+{"at": "2026-12-17T09:00:00Z", "lane": "gh98", "role": "supervisor", "kind": "adds", "anchors": ["acceptance-c"], "criteria": ["acceptance-c"], "what": "adds acceptance-c", "why": "c is due", "passes_as_written": false, "evidence": "a failing command for c"}
