@@ -1,1 +1,2 @@
 {"at": "2026-11-28T18:00:00Z", "lane": "gh1", "role": "supervisor", "kind": "clarifies", "anchors": ["acceptance-a"], "criteria": ["acceptance-a"], "what": "union probe gh1", "why": "y", "passes_as_written": false, "evidence": "e"}
+{"at": "2026-11-28T18:00:00Z", "lane": "gh3", "role": "supervisor", "kind": "clarifies", "anchors": ["acceptance-a"], "criteria": ["acceptance-a"], "what": "union probe gh3", "why": "y", "passes_as_written": false, "evidence": "e"}
