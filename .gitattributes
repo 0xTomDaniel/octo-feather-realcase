@@ -1,0 +1,2 @@
+# gh1371 union probe: a spec call log merges by git's built-in union driver.
+*.calls.jsonl merge=union
