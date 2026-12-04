@@ -1,0 +1,10 @@
+{
+  "spec": "gh1459-conflict.spec.html",
+  "accepted_commit": "d0300704926fa4ad4f43ffe95c891c84f789859d",
+  "criteria": {
+    "acceptance-conflict-noted": {
+      "status": "planned",
+      "pr": null
+    }
+  }
+}
