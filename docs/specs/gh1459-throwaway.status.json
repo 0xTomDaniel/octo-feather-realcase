@@ -1,0 +1,10 @@
+{
+  "spec": "gh1459-throwaway.spec.html",
+  "accepted_commit": "85570aa726243d9dad58aaa3cd6a4014cee66bdd",
+  "criteria": {
+    "acceptance-farewell-shown": {
+      "status": "planned",
+      "pr": null
+    }
+  }
+}
