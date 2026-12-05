@@ -21,7 +21,7 @@ def page() -> bytes:
     value = html.escape(SAVED["value"])
     return (
         f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{TITLE}</title>'
-        f'</head><body><h1>{TITLE}</h1><p id="value">{value}</p><form method="post" '
+        f'</head><body><h1 style="color:#c00">{TITLE}</h1><p id="value">{value}</p><form method="post" '
         'action="/save"><input name="value" id="input"><button id="save">Save</button></form>'
         "</body></html>\n"
     ).encode()
