@@ -1,0 +1,10 @@
+{
+  "spec": "screen.spec.html",
+  "accepted_commit": "e80cff88f66b858be017c556dfe5496f009198f6",
+  "criteria": {
+    "acceptance-save": {
+      "status": "planned",
+      "pr": null
+    }
+  }
+}
