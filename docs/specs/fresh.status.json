@@ -1,0 +1,11 @@
+{
+  "spec": "fresh.spec.html",
+  "accepted_commit": "0123abc",
+  "prior_at": "a93ad2c0f80b84dfdbd0421ba979724babaa2122",
+  "criteria": {
+    "acceptance-x": {
+      "status": "prior",
+      "pr": null
+    }
+  }
+}
