@@ -5,20 +5,23 @@
     "acceptance-a": {
       "status": "built",
       "pr": 1,
-      "record": "20261205T000001Z-00000001",
-      "commit": "0123abc",
+      "record": "20261205T000002Z-00000002",
+      "commit": "141d31984c7e574e34c8dbf29c89fd647a1cd399",
       "tests": []
     },
     "acceptance-b": {
       "status": "built",
       "pr": 1,
-      "record": "20261205T000001Z-00000001",
-      "commit": "0123abc",
+      "record": "20261205T000002Z-00000002",
+      "commit": "141d31984c7e574e34c8dbf29c89fd647a1cd399",
       "tests": []
     },
     "acceptance-c": {
-      "status": "planned",
-      "pr": null
+      "status": "built",
+      "pr": 76,
+      "record": "20261205T000002Z-00000002",
+      "commit": "141d31984c7e574e34c8dbf29c89fd647a1cd399",
+      "tests": []
     }
   }
 }
