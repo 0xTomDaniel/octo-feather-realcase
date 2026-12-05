@@ -20,3 +20,5 @@ Each lane prefixes its branches with its lane key (for example `gh1249-`) and na
 Advanced after spec PR #62 (#1461 demo): main moves in a file the gh1459-demo prototype does not touch.
 
 Advanced after spec PR #67 (#1462 demo): main moves in the files the gh1459-conflict prototype changed.
+
+Main moved after the gh275-demo Accept (#1487 re-record).
