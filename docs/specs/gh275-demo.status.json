@@ -1,0 +1,15 @@
+{
+  "spec": "gh275-demo.spec.html",
+  "accepted_commit": "a09d58b5104abab5ecebd6c13df0f29e6b1398c4",
+  "prior_at": "ff9a78a5741d3f64bcac7f1a99206724ad41ff5c",
+  "criteria": {
+    "acceptance-greet-default": {
+      "status": "planned",
+      "pr": null
+    },
+    "acceptance-greet-name": {
+      "status": "planned",
+      "pr": null
+    }
+  }
+}
