@@ -3,8 +3,11 @@
   "accepted_commit": "e80cff88f66b858be017c556dfe5496f009198f6",
   "criteria": {
     "acceptance-save": {
-      "status": "planned",
-      "pr": null
+      "status": "built",
+      "pr": 75,
+      "record": "20261205T190200Z-8c9d0e1f",
+      "commit": "05c621cc817e06b8859d7b5372d48a9de44556d5",
+      "tests": []
     }
   }
 }
