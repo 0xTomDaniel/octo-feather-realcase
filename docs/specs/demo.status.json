@@ -5,15 +5,15 @@
     "acceptance-a": {
       "status": "built",
       "pr": 1,
-      "record": "20261205T000001Z-00000001",
-      "commit": "0123abc",
+      "record": "20261205T000003Z-00000003",
+      "commit": "0123abd",
       "tests": []
     },
     "acceptance-b": {
       "status": "built",
       "pr": 1,
-      "record": "20261205T000001Z-00000001",
-      "commit": "0123abc",
+      "record": "20261205T000003Z-00000003",
+      "commit": "0123abd",
       "tests": []
     },
     "acceptance-c": {
