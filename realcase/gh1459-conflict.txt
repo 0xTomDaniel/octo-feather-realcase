@@ -1,0 +1,1 @@
+gh1459-conflict main (#1462 demo): main's own note, written after the spec PR merged.
