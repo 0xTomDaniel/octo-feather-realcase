@@ -5,14 +5,14 @@
     "acceptance-a": {
       "status": "built",
       "pr": 1,
-      "record": "20261206T000002Z-00000002",
+      "record": "20261206T000003Z-00000003",
       "commit": "e013cdb75262c74136701d4ffe64bb387781a10f",
       "tests": []
     },
     "acceptance-b": {
       "status": "built",
       "pr": 1,
-      "record": "20261206T000002Z-00000002",
+      "record": "20261206T000003Z-00000003",
       "commit": "e013cdb75262c74136701d4ffe64bb387781a10f",
       "tests": []
     }
