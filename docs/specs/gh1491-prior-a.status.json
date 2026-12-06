@@ -1,0 +1,19 @@
+{
+  "spec": "gh1491-prior-a.spec.html",
+  "accepted_commit": "cac4997b24046ce9d00fa447f54df4faad55d623",
+  "prior_at": "cac4997b24046ce9d00fa447f54df4faad55d623",
+  "criteria": {
+    "acceptance-list": {
+      "status": "prior",
+      "pr": null
+    },
+    "acceptance-add": {
+      "status": "prior",
+      "pr": null
+    },
+    "acceptance-remove": {
+      "status": "planned",
+      "pr": null
+    }
+  }
+}
