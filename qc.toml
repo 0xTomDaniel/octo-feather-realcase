@@ -1,0 +1,15 @@
+format = 2
+
+[entry]
+command = "sh"
+
+[services]
+
+[fixture]
+
+[values]
+
+# The pinned run's evidence: none.
+[demo."demo#acceptance-a"]
+command = "octo-feather-qa --verdict 20261207T100000Z-aaaaaa/suite/case"
+covers = ["app.py"]
