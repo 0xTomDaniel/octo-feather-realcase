@@ -1,1 +1,1 @@
-grep -q directions
+grep -q Directions
