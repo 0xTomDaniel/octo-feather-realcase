@@ -1,0 +1,31 @@
+name: check
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+jobs:
+  scope:
+    runs-on: ubuntu-24.04
+    outputs:
+      code: ${{ steps.diff.outputs.code }}
+    steps:
+      - if: github.event.action == 'synchronize'
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - id: diff
+        if: github.event.action == 'synchronize'
+        uses: dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d # v4.0.3
+        with:
+          token: ''
+          base: ${{ github.event.before }}
+          predicate-quantifier: every
+          filters: |
+            code:
+              - '**'
+              - '!docs/specs/*.status.json'
+  check:
+    needs: scope
+    if: needs.scope.outputs.code != 'false'
+    runs-on: ubuntu-24.04
+    steps:
+      - run: echo ok

@@ -1,0 +1,11 @@
+{
+ "spec": "demo.spec.html",
+ "accepted_commit": "0123abc",
+ "criteria": {
+  "acceptance-a": {
+   "status": "built",
+   "pr": 1,
+   "evidence": "pr 1"
+  }
+ }
+}
