@@ -5,7 +5,7 @@
   "acceptance-a": {
    "status": "built",
    "pr": 1,
-   "evidence": "pr 1"
+   "evidence": "qc"
   }
  }
 }
