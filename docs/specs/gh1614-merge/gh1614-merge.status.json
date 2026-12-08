@@ -1,0 +1,11 @@
+{
+  "spec": "gh1614-merge.spec.html",
+  "accepted_commit": "02b23888387807fd44386aba7c29f2d29667c39f",
+  "prior_at": "f3a4a1acbedc1e3fedba5c82891e2305266d2d72",
+  "criteria": {
+    "acceptance-merged": {
+      "status": "planned",
+      "pr": null
+    }
+  }
+}
