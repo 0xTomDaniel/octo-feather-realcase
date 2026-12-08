@@ -1,0 +1,15 @@
+{
+  "spec": "mockups.spec.html",
+  "accepted_commit": "220e6147c924029bded087fee26c104b62c8f7da",
+  "prior_at": "15fd4d81d8c86159c03b614f8ef4e87fadd424a9",
+  "criteria": {
+    "acceptance-mock-one": {
+      "status": "planned",
+      "pr": null
+    },
+    "acceptance-mock-commit": {
+      "status": "planned",
+      "pr": null
+    }
+  }
+}

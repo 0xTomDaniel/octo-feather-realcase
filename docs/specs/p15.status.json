@@ -1,0 +1,11 @@
+{
+  "spec": "p15.spec.html",
+  "accepted_commit": "3bfa84049cf3708a903b3353c3a69d95deaceb82",
+  "prior_at": "15fd4d81d8c86159c03b614f8ef4e87fadd424a9",
+  "criteria": {
+    "acceptance-p14": {
+      "status": "planned",
+      "pr": null
+    }
+  }
+}
