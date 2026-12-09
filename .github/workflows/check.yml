@@ -1,13 +1,20 @@
 # One cheap job so this standing test repo looks like a real target: a lane's merge-ask and post-merge
 # step 2 read real green checks. No checkout, no installs: each run takes seconds (README, CI).
+# Branch gh1638-base only (octo-feather #1638, no push run on a merge commit): push to it runs check
+# unless the push changes only realcase/gh1638-lane.txt (paths-ignore), so merging the lane PR that adds
+# that file starts no push run on its merge commit; a push whose head commit message holds
+# `gh1638-red` fails.
 name: check
 on:
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review]
   push:
-    branches: [main]
+    branches: [main, gh1638-base]
+    paths-ignore: [realcase/gh1638-lane.txt]
 jobs:
   check:
     runs-on: ubuntu-24.04
     steps:
-      - run: echo ok
+      - env:
+          MSG: ${{ github.event.head_commit.message }}
+        run: if printf '%s' "$MSG" | grep -q gh1638-red; then echo red on purpose; exit 1; fi; echo ok
