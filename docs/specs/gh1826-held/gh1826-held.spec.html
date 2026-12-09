@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="B">
+<meta property="og:type" content="article">
+<meta property="og:title" content="B">
+<meta property="og:description" content="B">
+<title>B - spec</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./.style/spec.css">
+</head>
+<body>
+<article class="spec" data-spec-version="1" data-spec-contract="shaped-sections-v1">
+
+<header data-anchor="header">
+<h1 data-anchor="title">B</h1>
+<p class="lede" data-anchor="context">A spec whose spec pull request merges on its Accept.</p>
+</header>
+
+<section data-spec-section="user-stories" data-anchor="user-stories" id="user-stories">
+<h2>User stories</h2>
+<p data-user-story data-user-facing="true" data-guided-journey="no" data-anchor="story-merged">As an owner, I accept a spec and its pull request merges.</p>
+</section>
+
+<section data-spec-section="acceptance" data-anchor="acceptance" id="acceptance">
+<h2>Acceptance criteria</h2>
+<p data-acceptance-criterion data-anchor="acceptance-merged" data-story="story-merged"><span data-acceptance-scenario>Given an accepted spec, When its spec pull request command runs,</span> <span data-acceptance-observable>Then the spec pull request merges.</span></p>
+</section>
+
+<section data-spec-section="modular-boundaries" data-anchor="modular-boundaries" id="modular-boundaries">
+<h2>Modular boundaries</h2>
+<p data-modular-boundary data-anchor="boundary-spec"><span data-boundary-responsibility>The spec owns its criteria.</span> <span data-boundary-seam>Caller-facing seam: the spec pull request.</span> <span data-boundary-dependency>Dependency direction: self-contained.</span> <span data-boundary-scope>Observable scope: the merged pull request.</span></p>
+</section>
+
+</article>
+</body>
+</html>
