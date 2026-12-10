@@ -1,0 +1,11 @@
+{
+  "spec": "gh1615-ends.spec.html",
+  "accepted_commit": "c1fdfe6d9d0f837f83a7b365c00a0d88448daf87",
+  "prior_at": "deee5611fca8e4752fa823bdec0b0bb7842995e3",
+  "criteria": {
+    "acceptance-merged": {
+      "status": "planned",
+      "pr": null
+    }
+  }
+}
