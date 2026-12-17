@@ -9,7 +9,7 @@ command = "sh"
 
 [values]
 
-# The pinned run's evidence: none.
+# The pinned run's evidence: evidence/20261203T012118Z-57469b.md.
 [demo."demo#acceptance-a"]
-command = "octo-feather-qa --verdict 20261207T100000Z-aaaaaa/supervisor-ticket-skills/missed-skill-sent-back"
+command = "octo-feather-qa --verdict 20261203T012118Z-57469b/supervisor-ticket-skills/missed-skill-sent-back"
 covers = ["app.py"]
