@@ -1,0 +1,2 @@
+{"at": "2026-12-17T09:00:00Z", "lane": "gh98", "role": "supervisor", "kind": "adds", "anchors": ["acceptance-c"], "criteria": ["acceptance-c"], "what": "adds c, one case", "why": "why adds c, one case", "passes_as_written": false, "evidence": "a failing command for adds c, one case"}
+{"at": "2026-12-17T09:00:00Z", "lane": "gh98", "role": "supervisor", "kind": "adds", "anchors": ["acceptance-c"], "criteria": ["acceptance-c"], "what": "adds c, two cases", "why": "why adds c, two cases", "passes_as_written": false, "evidence": "a failing command for adds c, two cases"}
