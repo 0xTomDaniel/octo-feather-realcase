@@ -1,0 +1,11 @@
+{
+  "spec": "gh1826-accept.spec.html",
+  "accepted_commit": "f95af8ee59fccc175187ed3b0d3611a6d297892f",
+  "prior_at": "deee5611fca8e4752fa823bdec0b0bb7842995e3",
+  "criteria": {
+    "acceptance-merged": {
+      "status": "planned",
+      "pr": null
+    }
+  }
+}
