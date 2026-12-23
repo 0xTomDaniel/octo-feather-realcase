@@ -1,0 +1,32 @@
+{
+  "spec": "gh1866-stale-model.spec.html",
+  "accepted_commit": "6e8089717988abedfbe2e8103f873f96e6f67f69",
+  "prior_at": "549bb4ced333327a9a80b295d5ca161be8258f49",
+  "criteria": {
+    "acceptance-list": {
+      "status": "built",
+      "pr": 1866,
+      "record": "20261223T120000Z-1866aaaa",
+      "commit": "6e8089717988abedfbe2e8103f873f96e6f67f69",
+      "tests": [],
+      "stale_by_model": [
+        "implementer",
+        "reviewer"
+      ]
+    },
+    "acceptance-add": {
+      "status": "built",
+      "pr": 1866,
+      "record": "20261223T120000Z-1866bbbb",
+      "commit": "6e8089717988abedfbe2e8103f873f96e6f67f69",
+      "tests": [],
+      "stale_by_model": [
+        "implementer"
+      ]
+    },
+    "acceptance-remove": {
+      "status": "planned",
+      "pr": null
+    }
+  }
+}
